@@ -42,7 +42,7 @@ class _HomeState extends State<Home> with TickerProviderStateMixin{
     _tabController = TabController(length: 5, vsync: this);
 Timer(
   Duration(seconds: 3),(){
-  sreen = true;
+  sreen = false;
   setState(() {
 
   });
@@ -66,7 +66,7 @@ Timer(
           title: Image.asset("Images/splash.png",height: h*.1,fit: BoxFit.cover,),
           actions: [
             Image.asset("Images/search.png",height:  h*.023,),
-            SizedBox(width: w*.08,),
+            SizedBox(width: w*.07,),
             Image.asset("Images/Scan.png",height:  h*.023,),
             SizedBox(width: w*.06,),
           ],
