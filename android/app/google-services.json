@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "344791186863",
+    "project_id": "map3-8180b",
+    "storage_bucket": "map3-8180b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344791186863:android:ef15f00f891c414a3c435a",
+        "android_client_info": {
+          "package_name": "com.example.map"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344791186863-8ubg52qt1amsfkpppdblnr5pehpiiq99.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.map",
+            "certificate_hash": "6db321137b624f5c17f338de7e103784819319db"
+          }
+        },
+        {
+          "client_id": "344791186863-9i1i3grif9tqhih97u7ts77iincg4cm8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjsE6Is_IxpnUGu0j_AuTrKoZYYhqQnxk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344791186863-9i1i3grif9tqhih97u7ts77iincg4cm8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
